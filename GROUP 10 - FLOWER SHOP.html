@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blooming Petals - Home</title>
+
+<style>
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#fff0f5;
+    overflow-x:hidden;
+}
+
+/* NAVBAR */
+nav{
+    background:rgba(255,105,180,0.85);
+    backdrop-filter:blur(10px);
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:fixed;
+    width:100%;
+    top:0;
+    left:0;
+    z-index:1000;
+    box-shadow:0 4px 15px rgba(0,0,0,0.15);
+}
+
+.logo{
+    color:white;
+    font-size:30px;
+    font-weight:bold;
+}
+
+.nav-links{
+    display:flex;
+    gap:18px;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+    font-size:16px;
+    padding:10px 22px;
+    border-radius:30px;
+    background:linear-gradient(135deg,#ff69b4,#ff1493);
+    transition:0.4s ease;
+}
+
+.nav-links a:hover{
+    transform:translateY(-4px) scale(1.08);
+}
+
+/* HERO */
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    background:
+    linear-gradient(rgba(255,105,180,0.45),rgba(255,105,180,0.45)),
+    url("https://images.unsplash.com/photo-1525310072745-f49212b5ac6d?q=80&w=2070&auto=format&fit=crop");
+    background-size:cover;
+    background-position:center;
+    padding:20px;
+}
+
+.hero-content{
+    background:rgba(255,255,255,0.18);
+    backdrop-filter:blur(14px);
+    padding:60px;
+    border-radius:30px;
+    width:90%;
+    max-width:850px;
+}
+
+.hero h1{
+    font-size:65px;
+}
+
+.hero p{
+    font-size:22px;
+    line-height:1.9;
+}
+
+.hero-btn{
+    display:inline-block;
+    margin-top:15px;
+    padding:16px 38px;
+    border-radius:35px;
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+    background:linear-gradient(135deg,#ff69b4,#ff1493);
+}
+
+/* FEATURES */
+.features{
+    padding:80px 40px;
+    text-align:center;
+}
+
+.features h2{
+    color:#ff1493;
+    font-size:40px;
+    margin-bottom:50px;
+}
+
+.feature-container{
+    display:flex;
+    gap:30px;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+.feature-box{
+    background:white;
+    width:300px;
+    padding:35px;
+    border-radius:25px;
+}
+
+/* QUOTE */
+.quote{
+    background:linear-gradient(to right,#ff69b4,#ff1493);
+    color:white;
+    padding:80px 30px;
+    text-align:center;
+}
+
+/* GALLERY */
+.gallery{
+    padding:80px 30px;
+    text-align:center;
+}
+
+.gallery h2{
+    font-size:40px;
+    color:#ff1493;
+    margin-bottom:40px;
+}
+
+.gallery-container{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.gallery-container img{
+    width:320px;
+    height:400px;
+    object-fit:cover;
+    border-radius:25px;
+    transition:0.4s;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+}
+
+.gallery-container img:hover{
+    transform:scale(1.05);
+}
+
+/* FOOTER */
+footer{
+    background:#f4a6c1;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .hero h1{font-size:40px;}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+<div class="logo">🌸 Blooming Petals</div>
+
+<div class="nav-links">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="productss.html">Products</a>
+<a href="contacts.html">Contact</a>
+<a href="Kart.html">Cart</a>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+<div class="hero-content">
+<h1>Welcome to Blooming Petals 🌸</h1>
+<p>
+Where flowers speak the language of love, joy, and unforgettable memories.
+</p>
+<a href="services.html" class="hero-btn">Explore Services</a>
+</div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+<h2>Why Choose Petals Bloom?</h2>
+
+<div class="feature-container">
+<div class="feature-box">
+<h3>💐 Fresh Flowers</h3>
+<p>Premium fresh flowers for every occasion.</p>
+</div>
+
+<div class="feature-box">
+<h3>🚚 Fast Delivery</h3>
+<p>Quick and reliable flower delivery.</p>
+</div>
+
+<div class="feature-box">
+<h3>🎁 Custom Bouquets</h3>
+<p>Personalized floral arrangements.</p>
+</div>
+</div>
+</section>
+
+<!-- QUOTE -->
+<section class="quote">
+<h2>“Every Flower Blooms In Its Own Time.” 🌸</h2>
+</section>
+
+<!-- GALLERY (FIXED) -->
+<section class="gallery">
+
+<h2>Popular Floral Arrangements 🌷</h2>
+
+<div class="gallery-container">
+
+<img src="https://images.unsplash.com/photo-1520763185298-1b434c919102?q=80&w=1200&auto=format&fit=crop" alt="Rose Bouquet">
+
+<img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?q=80&w=1200&auto=format&fit=crop" alt="Tulip Bouquet">
+
+<img src="https://images.unsplash.com/photo-1468327768560-75b778cbb551?q=80&w=1200&auto=format&fit=crop" alt="Sunflower Bouquet">
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+<p>© 2026 Blooming Petals | Made With Love 🌸</p>
+</footer>
+
+</body>
+</html>
